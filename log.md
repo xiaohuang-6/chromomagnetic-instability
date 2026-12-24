@@ -1,0 +1,8 @@
+# Verification Log — PC-002013
+
+- Compressed 6 source artifacts (`problem.json`, `solve.cpp`, `results_0.json`–`results_3.json`) into `data/` with deterministic `gzip -9 -n` (`mtime=0`) and recorded SHA-256 digests and byte lengths in `data/manifest.json`.
+- Excluded internal batch-scheduler scripts and Slurm logs (`*.out`, `*.err`) from the repository.
+- Derived Theorem 1 (exact closed-form continuum grand potential $F_\infty(g, q, h; W)$, exact unit BCS gap $g^* = 1$ for all $W > 0$, exact finite-$W$ Clogston–Chandrasekhar limit $h_{\mathrm{CC}}(W) = \sqrt{W\sqrt{W^2+1}-W^2} \to 1/\sqrt{2}$, and instability of the homogeneous Sarma branch), Theorem 2 (exact FF root $\eta^* = \coth(\eta^*) = 1.199678640258$, $h_{\mathrm{FF}}(\infty) = \frac{1}{2}\sinh(\eta^*) = 0.754439780769$, and exact finite-$W$ scaling $h_{\mathrm{FF}}(W) = 2 h_{\mathrm{FF}}(\infty)/(1 + \sqrt{1+W^{-2}})$), and Theorem 3 (exact continuum finite-$q$ curvature $d_\infty = +\frac{2}{3}$ across the entire `PC-2013` domain with $h + \varepsilon < 1$).
+- Verified all 8,192 rows across `results_0.json.gz`–`results_3.json.gz`: `BCS=3175`, `FF=934`, `Normal=4083`, `0/0/0` phase-boundary violations, `spot_err=8.46e-09`, and diagnosed the `558` (`task 0`) and `2` (`task 1`) negative `out4` entries as midpoint-quadrature cusp-aliasing/rounding artifacts.
+- Built pure-stdlib verifier `verify.py` / `verify.sh` and confirmed byte-identical output across two consecutive runs (`check_output.txt` SHA-256 `ded07eb513ce2766ebc385a8dd551fd83ccef68ae0abab6b89c420fdfa650250`) with `12/12` fail-closed tamper tests rejected.
+- Verified all literature citations via web lookup (`1005.4814`, `1302.4264`, `0709.4635`, `hep-ph/0407049`, `hep-ph/0410401`, `hep-ph/0507303`, `hep-ph/0008208`).

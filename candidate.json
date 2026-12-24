@@ -1,0 +1,120 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-002013",
+  "title": "True ground state resolving the chromomagnetic instability of gapless colour superconductors",
+  "status": "partially_resolved",
+  "contribution_type": "exact_continuum_ff_bcs_analysis_and_8192_row_audit",
+  "arithmetic": "pure_python3_stdlib_zero_external_dependencies",
+  "analytical_results": {
+    "h_cc_inf": 0.7071067811865475,
+    "h_cc_W6": 0.7046809078,
+    "h_cc_W16": 0.7067621029,
+    "eta_star_ff": 1.199678640257734,
+    "h_ff_inf": 0.75443978076916,
+    "h_ff_W6": 0.7492721426,
+    "h_ff_W16": 0.7537044586,
+    "q_ff_inf": 0.905085290349488,
+    "ff_window_inf": 0.047332999582612,
+    "exact_finite_q_curvature_d_inf": "2/3",
+    "curvature_max_err": 1.15e-07,
+    "sarma_branch_local_maximum": true,
+    "neutral_3flavor_qcd_solved": false
+  },
+  "results_audit": {
+    "files": [
+      "results_0.json.gz",
+      "results_1.json.gz",
+      "results_2.json.gz",
+      "results_3.json.gz"
+    ],
+    "records_verified": 8192,
+    "phase_counts": {
+      "BCS": 3175,
+      "FF": 934,
+      "Normal": 4083
+    },
+    "boundary_violations": {
+      "BCS_above_h_cc_plus_0.001": 0,
+      "FF_above_h_ff": 0,
+      "Normal_below_h_ff_minus_0.002": 0
+    },
+    "spot_check_max_err": 8.46e-09,
+    "ff_ratio_near_hff": {
+      "n": 144,
+      "mean": 1.2019,
+      "min": 1.1956,
+      "max": 1.2079
+    },
+    "datasets": [
+      {
+        "file": "results_0.json.gz",
+        "z": 0.5,
+        "eps": 0.005,
+        "BCS": 773,
+        "FF": 242,
+        "Normal": 1033,
+        "out4_mean": 0.649668,
+        "out4_std": 1.113313,
+        "out4_min": -5.418e-08,
+        "out4_max": 6.013715,
+        "out4_neg": 558
+      },
+      {
+        "file": "results_1.json.gz",
+        "z": 1.5,
+        "eps": 0.015,
+        "BCS": 788,
+        "FF": 228,
+        "Normal": 1032,
+        "out4_mean": 0.67249,
+        "out4_std": 0.389334,
+        "out4_min": -2.211e-10,
+        "out4_max": 2.064184,
+        "out4_neg": 2
+      },
+      {
+        "file": "results_2.json.gz",
+        "z": 2.5,
+        "eps": 0.025,
+        "BCS": 798,
+        "FF": 247,
+        "Normal": 1003,
+        "out4_mean": 0.6653,
+        "out4_std": 0.138382,
+        "out4_min": 0.354491,
+        "out4_max": 1.23685,
+        "out4_neg": 0
+      },
+      {
+        "file": "results_3.json.gz",
+        "z": 3.5,
+        "eps": 0.035,
+        "BCS": 816,
+        "FF": 217,
+        "Normal": 1015,
+        "out4_mean": 0.667861,
+        "out4_std": 0.063418,
+        "out4_min": 0.548288,
+        "out4_max": 0.909576,
+        "out4_neg": 0
+      }
+    ],
+    "curvature_aliasing_note": "Negative out4 values in task 0 (558/2048, min=-5.418e-08) and task 1 (2/2048, min=-2.211e-10) are midpoint-quadrature cusp-aliasing/rounding artifacts because eps < W/512; exact continuum curvature is identically +2/3 across the entire parameter domain."
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
+    "check_output_sha256": "ded07eb513ce2766ebc385a8dd551fd83ccef68ae0abab6b89c420fdfa650250",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/1005.4814",
+    "https://arxiv.org/abs/1302.4264",
+    "https://arxiv.org/abs/0709.4635",
+    "https://arxiv.org/abs/hep-ph/0407049",
+    "https://arxiv.org/abs/hep-ph/0410401",
+    "https://arxiv.org/abs/hep-ph/0507303",
+    "https://arxiv.org/abs/hep-ph/0008208"
+  ]
+}

@@ -1,0 +1,15 @@
+PC-002013 VERIFICATION PASS
+manifest_artifacts_verified: 6/6
+h_cc_inf: 0.707106781187 (W=6: 0.7046809078, W=16: 0.7067621029)
+eta_star: 1.199678640258
+h_ff_inf: 0.754439780769 (W=6: 0.7492721426, W=16: 0.7537044586)
+q_ff_inf: 0.905085290349
+ff_window_inf: 0.047332999583
+exact_curvature_d_inf: 2/3 (max_err=1.15e-07)
+dataset_records_verified: 8192 (BCS=3175, FF=934, Norm=4083, boundary_violations=0/0/0, spot_err=8.46e-09)
+ff_ratio_near_hff: n=144 mean=1.2019 range=[1.1956, 1.2079]
+  results_0.json.gz: z=0.5 eps=0.005 BCS=773 FF=242 Norm=1033 out4_mean=0.649668 out4_std=1.113313 min=-5.418e-08 max=6.013715 neg=558/2048
+  results_1.json.gz: z=1.5 eps=0.015 BCS=788 FF=228 Norm=1032 out4_mean=0.672490 out4_std=0.389334 min=-2.211e-10 max=2.064184 neg=2/2048
+  results_2.json.gz: z=2.5 eps=0.025 BCS=798 FF=247 Norm=1003 out4_mean=0.665300 out4_std=0.138382 min=3.545e-01 max=1.236850 neg=0/2048
+  results_3.json.gz: z=3.5 eps=0.035 BCS=816 FF=217 Norm=1015 out4_mean=0.667861 out4_std=0.063418 min=5.483e-01 max=0.909576 neg=0/2048
+tamper_tests_rejected: 12/12
